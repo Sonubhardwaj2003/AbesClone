@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* ABOUT PAGE */
+      .about-page {
+        background: linear-gradient(135deg, #f8fafc, #e0f2fe);
+        padding: 80px 0;
+      }
+
+      .about-header {
+        text-align: center;
+        margin-bottom: 50px;
+      }
+
+      .about-header h1 {
+        font-size: 3rem;
+        color: #111827;
+      }
+
+      .about-header p {
+        font-size: 1.2rem;
+        color: #475569;
+        margin-top: 10px;
+      }
+
+      .about-content {
+        display: grid;
+        grid-template-columns: 1fr 1.3fr;
+        gap: 50px;
+        align-items: center;
+      }
+
+      /* TEXT */
+      .about-text p {
+        font-size: 1.05rem;
+        color: #334155;
+        line-height: 1.8;
+        margin-bottom: 20px;
+      }
+
+      /* HIGHLIGHTS GRID */
+      .about-highlights {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+
+      .highlight-card {
+        background: white;
+        padding: 25px;
+        border-radius: 15px;
+        border-left: 5px solid #38bdf8;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        transition: 0.3s;
+      }
+
+      .highlight-card h3 {
+        color: #1e293b;
+        margin-bottom: 8px;
+      }
+
+      .highlight-card p {
+        color: #475569;
+        font-size: 0.95rem;
+      }
+
+      .highlight-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+      }
+
+      /* RESPONSIVE */
+      @media screen and (max-width: 900px) {
+        .about-content {
+          grid-template-columns: 1fr;
+        }
+
+        .about-highlights {
+          grid-template-columns: 1fr;
+        }
+
+        .about-header h1 {
+          font-size: 2.3rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <section class="about-page">
+      <div class="about-header">
+        <h1>About ABES Engineering College</h1>
+        <p>Shaping Future Engineers Since 2000</p>
+      </div>
+
+      <div class="about-content container">
+        <div class="about-text">
+          <p>
+            <strong>ABES Engineering College (ABESEC)</strong> is a premier
+            private engineering institution located in Ghaziabad, Uttar Pradesh.
+            Established in 2000, the college is affiliated with
+            <strong>Dr. A.P.J. Abdul Kalam Technical University (AKTU)</strong>
+            and approved by <strong>AICTE</strong>.
+          </p>
+
+          <p>
+            With a strong focus on academic excellence, innovation, and industry
+            collaboration, ABES EC provides a holistic learning environment that
+            prepares students for real-world challenges.
+          </p>
+        </div>
+
+        <div class="about-highlights">
+          <div class="highlight-card">
+            <h3>🎓 Courses</h3>
+            <p>B.Tech, MBA, MCA across CSE, ECE, ME, EE & Civil Engineering</p>
+          </div>
+
+          <div class="highlight-card">
+            <h3>🏫 Campus</h3>
+            <p>
+              Modern labs, smart classrooms, library, sports & innovation
+              centers
+            </p>
+          </div>
+
+          <div class="highlight-card">
+            <h3>⭐ Accreditation</h3>
+            <p>NAAC Accredited & ranked among top private colleges in UP</p>
+          </div>
+
+          <div class="highlight-card">
+            <h3>💼 Placements</h3>
+            <p>Recruiters include TCS, Infosys, Wipro, HCL & leading MNCs</p>
+          </div>
+
+          <div class="highlight-card">
+            <h3>🎭 Student Life</h3>
+            <p>
+              Technical clubs, cultural events, sports & leadership programs
+            </p>
+          </div>
+
+          <div class="highlight-card">
+            <h3>📍 Location</h3>
+            <p>Located in NCR (Ghaziabad) near Delhi & Noida</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
